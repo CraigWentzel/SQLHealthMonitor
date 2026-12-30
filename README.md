@@ -2,7 +2,7 @@
 
 A local-only, read-only ASP.NET Core Web API (.NET 10) and static dashboard for monitoring SQL Server database states and allocated file sizes using ADO.NET (`Microsoft.Data.SqlClient`).
 
-![SQL Server Health Monitor Dashboard](dashboard-preview.png)
+![SQL Server Health Monitor Dashboard](dashboard.png)
 
 ## Features
 - **Connection Check:** `/api/health/connection` verifies SQL Server instance availability.
